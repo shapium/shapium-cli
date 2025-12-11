@@ -1,0 +1,2 @@
+# shapium-cli
+Generated scaffold.
